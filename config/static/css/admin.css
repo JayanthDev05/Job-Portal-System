@@ -1,0 +1,110 @@
+/* Django Admin Background */
+body {
+    background: #f1f0ff !important;
+}
+
+/* Header */
+#header {
+    background: linear-gradient(135deg, #302b63, #4776e6) !important;
+    color: white !important;
+}
+
+/* Header links */
+#header a:link,
+#header a:visited {
+    color: white !important;
+}
+
+/* Breadcrumbs */
+div.breadcrumbs {
+    background: #5145a8 !important;
+    color: white !important;
+}
+
+/* Module headings */
+.module h2,
+.module caption {
+    background: #5145a8 !important;
+    color: white !important;
+}
+
+/* Buttons */
+.button,
+input[type=submit],
+input[type=button],
+.submit-row input {
+    background: #4776e6 !important;
+    color: white !important;
+    border-radius: 7px !important;
+}
+
+/* Main content */
+#content {
+    background: #f1f0ff;
+}
+
+/* Tables */
+#result_list {
+    background: white;
+}
+
+/* Admin Table Design */
+#result_list {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(48, 43, 99, 0.10);
+}
+
+/* Table Header */
+#result_list thead th {
+    background: linear-gradient(135deg, #302b63, #4776e6);
+    color: white;
+    padding: 15px;
+}
+
+/* Table Rows */
+#result_list tbody tr {
+    transition: 0.3s ease;
+}
+
+#result_list tbody tr:hover {
+    background: #eeeaff !important;
+}
+
+/* Table Cells */
+#result_list tbody td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Search Box */
+#toolbar {
+    background: #e9e7ff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Filter Section */
+#changelist-filter {
+    background: #e8f5ff;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Add Button */
+.object-tools a {
+    background: linear-gradient(135deg, #11998e, #38ef7d) !important;
+    color: white !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+}
+
+/* Form Design */
+fieldset {
+    background: white;
+    border-radius: 12px;
+    padding: 20px !important;
+    border: 1px solid #dedbff !important;
+}

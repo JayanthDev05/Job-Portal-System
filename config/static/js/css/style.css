@@ -1,0 +1,166 @@
+
+/* Royal Blue + Orange Job Listing Theme */
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #0B1F4D, #164E9A, #2563EB);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: #FFFFFF !important;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(120deg, #0B1F4D, #1D4ED8, #0284C7);
+    color: white;
+    padding: 90px 20px;
+    border-radius: 0 0 40px 40px;
+}
+
+/* Total Jobs Card */
+.container > .card {
+    background: linear-gradient(135deg, #FFFFFF, #DBEAFE);
+    border-left: 6px solid #F97316;
+    border-radius: 18px;
+}
+
+/* Search Form */
+form.card {
+    background: #FFFFFF;
+    border: 1px solid #BFDBFE;
+    border-top: 5px solid #2563EB;
+    border-radius: 20px;
+}
+
+/* Job Cards */
+.job-card {
+    background: linear-gradient(145deg, #FFFFFF, #EFF6FF);
+    border: 1px solid #BFDBFE;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 8px 22px rgba(30, 64, 175, 0.10);
+    transition: all 0.3s ease;
+}
+
+.job-card:hover {
+    transform: translateY(-8px);
+    border-color: #F97316;
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.18);
+}
+
+.job-card h4 {
+    color: #123477;
+    font-weight: 800;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(90deg, #1D4ED8, #2563EB);
+    border: none;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #0B1F4D;
+    color: white;
+}
+
+.btn-apply {
+    background: linear-gradient(90deg, #F97316, #EA580C);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 22px;
+    font-weight: bold;
+}
+
+.btn-apply:hover {
+    background: linear-gradient(90deg, #C2410C, #F97316);
+    color: white;
+}
+
+/* Pagination */
+.pagination .page-link {
+    color: #1D4ED8;
+    border-radius: 8px;
+    margin: 0 4px;
+}
+
+.pagination .active .page-link {
+    background: #1D4ED8;
+    border-color: #1D4ED8;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(90deg, #0B1F4D, #164E9A);
+    color: white;
+    padding: 28px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+
+/* Colourful Total Jobs Card */
+.container > .card {
+    background: linear-gradient(
+        120deg,
+        #312E81,
+        #6D28D9,
+        #9333EA
+    ) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(49, 46, 129, 0.25);
+}
+
+.container > .card h5,
+.container > .card h2 {
+    color: white !important;
+}
+
+/* Colourful Search Section */
+form.card {
+    background: linear-gradient(
+        120deg,
+        #DBEAFE,
+        #F3E8FF,
+        #FCE7F3
+    ) !important;
+    border: 2px solid #A78BFA !important;
+    border-top: 6px solid #7C3AED !important;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(109, 40, 217, 0.15);
+}
+
+form.card h5 {
+    color: #312E81;
+    font-weight: 800;
+}
+
+/* Search Input */
+form.card .form-control,
+form.card .form-select {
+    background: #FFFFFF;
+    border: 2px solid #C4B5FD;
+    color: #312E81;
+}
+
+/* Search Button */
+form.card .btn-primary {
+    background: linear-gradient(90deg, #6D28D9, #2563EB);
+    border: none;
+}
+
+/* Reset Button */
+form.card .btn-outline-secondary {
+    background: #FFFFFF;
+    border: 1px solid #9333EA;
+    color: #6D28D9;
+}
