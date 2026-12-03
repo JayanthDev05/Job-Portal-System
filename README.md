@@ -2,6 +2,12 @@
 
 A web-based Job Portal application developed using Python and Django. It allows users to browse job opportunities, search and filter jobs, view job details, and submit job applications.
 
+## 🚀 Live Demo
+
+**Live Website:** https://job-portal-system-h661.onrender.com
+
+**Admin Panel:** https://job-portal-system-h661.onrender.com/admin/
+
 ## 🚀 Features
 
 - Job Listing – Display available job opportunities.
