@@ -51,6 +51,7 @@ def job_detail(request, pk):
     return render(request, 'jobs/job_detail.html', {'job': job})
 
 
+
 def apply_for_job(request, pk):
     job = get_object_or_404(Job, pk=pk)
 
@@ -62,13 +63,16 @@ def apply_for_job(request, pk):
             application.job = job
             application.save()
 
-            send_mail(
-                subject='Job Application Successful',
-                message=f'Hello {application.applicant_name}, your application for {job.title} has been received successfully.',
-                from_email=settings.DEFAULT_FROM_EMAIL,
-                recipient_list=[application.email],
-                
-            )
+            try:
+                send_mail(
+                    subject='Job Application Successful',
+                    message=f'Hello {application.applicant_name}, your application for {job.title} has been received successfully.',
+                    from_email=settings.DEFAULT_FROM_EMAIL,
+                    recipient_list=[application.email],
+                    fail_silently=True,
+                )
+            except Exception as e:
+                print("Email sending failed:", e)
 
             return render(request, 'jobs/success.html', {'job': job})
 
@@ -79,6 +83,7 @@ def apply_for_job(request, pk):
         'form': form,
         'job': job
     })
+
 
 @staff_member_required
 def admin_dashboard(request):
